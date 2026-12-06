@@ -1,0 +1,1574 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumair Khan & Iqra Fatima — Wedding Invitation</title>
+  <meta name="description" content="Owais Khan (S/O Late Munna Khan) solicits your gracious presence on the auspicious occasion of the Wedding Reception of his son Sumair Khan with Iqra Fatima — 19 & 20 January 2027, Aligarh." />
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond, Great Vibes, Amiri, Noto Nastaliq Urdu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Great+Vibes&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            cream: '#F5EFE6',
+            gold: {
+              light: '#DFC695',
+              champagne: '#C5A059',
+              antique: '#B69354',
+              deep: '#8E6F35',
+            },
+            ink: {
+              charcoal: '#2C2A29',
+              slate: '#5A5650',
+            }
+          },
+          fontFamily: {
+            cinzel: ['"Cinzel"', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            cormorant: ['"Cormorant Garamond"', 'serif'],
+            amiri: ['"Amiri"', 'serif'],
+            urdu: ['"Noto Nastaliq Urdu"', '"Amiri"', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Pearlescent Paper Styling */
+    body {
+      background-color: #EAE2D5;
+      color: #2C2A29;
+      font-family: 'Cormorant Garamond', serif;
+      overflow-x: hidden;
+    }
+
+    body.splash-locked {
+      overflow: hidden;
+    }
+
+    .pearlescent-paper {
+      background-color: #FAF7F2;
+      background-image:
+        radial-gradient(circle at 16% 10%, rgba(255, 255, 255, 0.92) 0%, rgba(250, 247, 242, 0) 45%),
+        radial-gradient(circle at 86% 90%, rgba(197, 160, 89, 0.14) 0%, rgba(245, 239, 230, 0) 50%),
+        linear-gradient(145deg, #FAF7F2 0%, #F5EFE6 52%, #FAF7F2 100%);
+    }
+
+    /* Antique Gold Foil Text */
+    .gold-foil-text {
+      background: linear-gradient(135deg, #8E6F35 0%, #C5A059 48%, #B69354 76%, #8E6F35 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Double-Line Luxury Card Border */
+    .luxury-frame {
+      position: relative;
+      border: 1px solid rgba(182, 147, 84, 0.45);
+      box-shadow: 0 12px 34px -10px rgba(44, 42, 41, 0.1);
+    }
+    .luxury-frame::after {
+      content: '';
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(197, 160, 89, 0.28);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    /* Envelope Splash Transition */
+    #envelope-splash {
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                  visibility 0.8s;
+    }
+    #envelope-splash.is-open {
+      opacity: 0;
+      transform: translateY(-30px) scale(1.03);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s ease-out, transform 0.75s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Soft Gold Pulse on Open Invitation CTA */
+    @keyframes goldPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(182, 147, 84, 0.38); }
+      50% { box-shadow: 0 0 0 12px rgba(182, 147, 84, 0); }
+    }
+    .cta-pulse {
+      animation: goldPulse 2.6s infinite;
+    }
+
+    /* Active State for Language Switcher Pills */
+    .lang-pill-btn.active {
+      background: linear-gradient(135deg, #8E6F35 0%, #B69354 60%, #C5A059 100%);
+      color: #FAF7F2 !important;
+      box-shadow: 0 2px 8px rgba(142, 111, 53, 0.3);
+    }
+
+    /* Keep Phone Numbers Left-to-Right inside Urdu RTL Text */
+    .ltr-inline {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* Animated Equalizer Bars for Circular Audio Button */
+    .eq-bar {
+      width: 2.5px;
+      border-radius: 9999px;
+      background-color: #8E6F35;
+      animation: eqBounce 1s ease-in-out infinite;
+    }
+    .eq-bar:nth-child(1) { height: 8px; animation-delay: 0s; }
+    .eq-bar:nth-child(2) { height: 15px; animation-delay: 0.2s; }
+    .eq-bar:nth-child(3) { height: 11px; animation-delay: 0.4s; }
+    .eq-bar:nth-child(4) { height: 14px; animation-delay: 0.15s; }
+
+    @keyframes eqBounce {
+      0%, 100% { transform: scaleY(0.4); }
+      50% { transform: scaleY(1); }
+    }
+
+    /* Gold Confetti Animation for Attendance Confirmation */
+    .confetti-piece {
+      position: fixed;
+      width: 8px;
+      height: 11px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: confettiDrop 2.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    }
+    @keyframes confettiDrop {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(88vh) rotate(540deg); opacity: 0; }
+    }
+
+    /* Authentic Nastaliq Urdu Typography & RTL Support */
+    body.urdu-mode {
+      font-family: 'Noto Nastaliq Urdu', 'Amiri', serif;
+    }
+
+    body.urdu-mode [data-i18n],
+    body.urdu-mode [data-i18n-html],
+    body.urdu-mode input,
+    body.urdu-mode select,
+    body.urdu-mode textarea,
+    body.urdu-mode button:not(.lang-pill-btn):not(#music-toggle-btn) {
+      font-family: 'Noto Nastaliq Urdu', 'Amiri', serif !important;
+      letter-spacing: 0 !important;
+      text-transform: none !important;
+      font-style: normal !important;
+      line-height: 2 !important;
+    }
+
+    /* Prevent Nastaliq Diacritics from Clipping on Couple Names */
+    body.urdu-mode .urdu-name {
+      background: none !important;
+      -webkit-background-clip: initial !important;
+      -webkit-text-fill-color: #9A7738 !important;
+      color: #9A7738 !important;
+      font-size: 2.2rem !important;
+      line-height: 2 !important;
+      font-weight: 600 !important;
+      padding-top: 0.15rem;
+      padding-bottom: 0.15rem;
+    }
+
+    body.urdu-mode .urdu-title-lg {
+      font-size: 1.4rem !important;
+      line-height: 2 !important;
+    }
+
+    body.urdu-mode .urdu-body-sm {
+      font-size: 0.9rem !important;
+      line-height: 2.05 !important;
+    }
+
+    body.urdu-mode .urdu-body-xs {
+      font-size: 0.8rem !important;
+      line-height: 2 !important;
+    }
+  </style>
+</head>
+
+<body class="splash-locked antialiased selection:bg-gold-light/40">
+
+  <!-- Hidden HTML5 Audio Element (Vocals-Only Muhammad Al Muqit Wedding Nasheed) -->
+  <audio id="nasheedAudio" preload="auto" playsinline>
+    <source src="https://archive.org/download/y-2mate.com-new-wedding-nasheed-music-free-muhammad-al-muqit/y2mate.com%20-%20New%20Wedding%20Nasheed%20Music%20Free%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%B7%20%D8%B9%D8%B1%D9%88%D8%B3%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20Muhammad%20al%20Muqit.mp3" type="audio/mpeg" />
+    <source src="muhammad-al-muqit-wedding-nasheed.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Floating Translucent Toast (Used only for Calendar, Share & RSVP feedback) -->
+  <div id="toast-banner" role="status" aria-live="polite"
+       class="fixed top-5 left-1/2 -translate-x-1/2 z-[90] px-5 py-2.5 rounded-full bg-ivory/95 backdrop-blur-md text-ink-charcoal font-cinzel text-[11px] sm:text-xs tracking-[0.12em] shadow-lg border border-gold-champagne/50 opacity-0 pointer-events-none transition-all duration-500 -translate-y-3 text-center max-w-[92vw] whitespace-nowrap overflow-hidden text-ellipsis">
+  </div>
+
+  <!-- Fixed Top-Right Bilingual Switcher (EN | اردو) — Shown After Opening Envelope -->
+  <div id="floating-lang-bar" dir="ltr"
+       class="hidden fixed top-4 right-4 z-[80] items-center gap-1 p-1 rounded-full bg-ivory/95 backdrop-blur-md border border-gold-antique/60 shadow-[0_6px_20px_rgba(44,42,41,0.14)]">
+    <button type="button" data-lang-choice="en"
+            class="lang-pill-btn active px-3 py-1 rounded-full font-cinzel text-[10.5px] tracking-[0.12em] text-ink-charcoal transition-all cursor-pointer">
+      EN
+    </button>
+    <button type="button" data-lang-choice="ur"
+            class="lang-pill-btn px-3 py-0.5 rounded-full font-urdu text-xs leading-relaxed text-ink-charcoal transition-all cursor-pointer">
+      اردو
+    </button>
+  </div>
+
+  <!-- Fixed Bottom-Right Minimal Circular Audio Toggle Button (Icon Only, No Music Name) -->
+  <button id="music-toggle-btn" type="button"
+          aria-label="Mute or Unmute Audio"
+          class="hidden fixed bottom-5 right-5 z-[80] w-11 h-11 rounded-full bg-ivory/95 backdrop-blur-md border border-gold-antique/65 shadow-[0_8px_24px_rgba(44,42,41,0.18)] items-center justify-center hover:scale-105 active:scale-95 transition-all cursor-pointer">
+    <!-- Playing State: Animated Gold Equalizer Bars -->
+    <span id="music-icon-playing" class="flex items-end gap-[3px] h-4">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </span>
+    <!-- Paused/Muted State: Clean Speaker Muted Icon -->
+    <svg id="music-icon-muted" class="hidden w-5 h-5 text-ink-slate" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+    </svg>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- 1. OPENING ENVELOPE SPLASH SCREEN                                     -->
+  <!-- ===================================================================== -->
+  <div id="envelope-splash" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#E4DBD0]/95 backdrop-blur-sm overflow-y-auto">
+    <div id="splash-card" class="relative w-full max-w-[440px] min-h-[84vh] sm:min-h-[650px] pearlescent-paper rounded-3xl luxury-frame flex flex-col items-center justify-between py-7 px-5 sm:px-6 text-center overflow-hidden shadow-2xl my-auto">
+
+      <!-- Top Envelope Flap Curve -->
+      <div class="absolute top-0 inset-x-0 h-20 bg-gradient-to-b from-cream/95 to-transparent border-b border-gold-champagne/40 rounded-b-[48%] pointer-events-none"></div>
+
+      <!-- Champagne-Gold Rose Line-Art (Top-Left Corner) -->
+      <svg class="absolute top-2 left-2 w-24 h-24 text-gold-antique/55 pointer-events-none" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.1">
+        <path d="M12 108 C16 62, 36 26, 108 12" stroke-opacity="0.45"/>
+        <path d="M36 38 C26 24, 48 14, 54 28 C60 42, 42 48, 36 38 Z" fill="rgba(197,160,89,0.1)"/>
+        <path d="M41 35 C37 28, 47 24, 49 31 C51 37, 43 39, 41 35 Z"/>
+        <path d="M22 68 C10 58, 22 44, 34 52 C40 56, 32 72, 22 68 Z" fill="rgba(197,160,89,0.14)"/>
+        <path d="M68 22 C78 10, 94 20, 82 32 C76 38, 62 30, 68 22 Z" fill="rgba(197,160,89,0.14)"/>
+      </svg>
+
+      <!-- Champagne-Gold Rose Line-Art (Bottom-Right Corner) -->
+      <svg class="absolute bottom-2 right-2 w-24 h-24 text-gold-antique/55 rotate-180 pointer-events-none" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.1">
+        <path d="M12 108 C16 62, 36 26, 108 12" stroke-opacity="0.45"/>
+        <path d="M36 38 C26 24, 48 14, 54 28 C60 42, 42 48, 36 38 Z" fill="rgba(197,160,89,0.1)"/>
+        <path d="M41 35 C37 28, 47 24, 49 31 C51 37, 43 39, 41 35 Z"/>
+        <path d="M22 68 C10 58, 22 44, 34 52 C40 56, 32 72, 22 68 Z" fill="rgba(197,160,89,0.14)"/>
+        <path d="M68 22 C78 10, 94 20, 82 32 C76 38, 62 30, 68 22 Z" fill="rgba(197,160,89,0.14)"/>
+      </svg>
+
+      <!-- Top Bilingual Switcher + Circular Antique-Gold Wreath 'SI' Monogram Seal -->
+      <div class="relative z-10 mt-1 flex flex-col items-center">
+        <!-- Bilingual Switcher right on the Opening Envelope -->
+        <div dir="ltr" class="mb-3 inline-flex items-center gap-1 p-1 rounded-full bg-ivory/90 border border-gold-champagne/55 shadow-sm">
+          <button type="button" data-lang-choice="en"
+                  class="lang-pill-btn active px-3.5 py-1 rounded-full font-cinzel text-[10px] tracking-[0.14em] text-ink-charcoal transition-all cursor-pointer">
+            English
+          </button>
+          <button type="button" data-lang-choice="ur"
+                  class="lang-pill-btn px-3.5 py-0.5 rounded-full font-urdu text-xs leading-relaxed text-ink-charcoal transition-all cursor-pointer">
+            اردو
+          </button>
+        </div>
+
+        <!-- Circular SI Monogram Seal -->
+        <div class="relative w-[84px] h-[84px] sm:w-24 sm:h-24 rounded-full bg-ivory shadow-sm flex items-center justify-center">
+          <svg class="absolute inset-0 w-full h-full text-gold-antique" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.4">
+            <circle cx="50" cy="50" r="42" stroke-opacity="0.45"/>
+            <circle cx="50" cy="50" r="37" stroke-opacity="0.7" stroke-dasharray="2 2"/>
+            <path d="M50 8 C46 14, 42 16, 36 16 C40 12, 45 9, 50 8 Z" fill="currentColor" fill-opacity="0.75"/>
+            <path d="M50 8 C54 14, 58 16, 64 16 C60 12, 55 9, 50 8 Z" fill="currentColor" fill-opacity="0.75"/>
+            <path d="M50 92 C46 86, 42 84, 36 84 C40 88, 45 91, 50 92 Z" fill="currentColor" fill-opacity="0.75"/>
+            <path d="M50 92 C54 86, 58 84, 64 84 C60 88, 55 91, 50 92 Z" fill="currentColor" fill-opacity="0.75"/>
+          </svg>
+          <span class="font-cinzel text-2xl sm:text-[26px] font-semibold tracking-wider gold-foil-text italic pr-0.5">SI</span>
+        </div>
+      </div>
+
+      <!-- Envelope Center Content (Matches Finalized Envelope) -->
+      <div class="relative z-10 my-auto py-3 w-full">
+        <p data-i18n="env_title" class="font-cinzel text-lg sm:text-xl tracking-[0.28em] text-ink-charcoal uppercase urdu-title-lg">INVITATION</p>
+
+        <!-- Crisp Dark Charcoal Underline with Ornamental Flourish -->
+        <div class="flex flex-col items-center mt-1 mb-4">
+          <div class="w-40 h-[1.5px] bg-ink-charcoal/85"></div>
+          <svg class="w-12 h-4 text-gold-antique -mt-0.5" viewBox="0 0 60 20" fill="none" stroke="currentColor" stroke-width="1.2">
+            <path d="M8 6 C18 6, 22 14, 30 14 C38 14, 42 6, 52 6"/>
+            <circle cx="30" cy="10" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <h1 data-i18n-html="env_couple" class="font-script text-5xl sm:text-6xl gold-foil-text leading-tight py-1 urdu-name">
+          Sumair <span class="text-3xl align-middle font-cormorant italic text-gold-deep">&ndash;</span> Iqra
+        </h1>
+
+        <!-- Envelope Date Lockup: JANUARY / WEDNESDAY | 20 | 07:00 PM / 2027 -->
+        <div dir="ltr" class="mt-5 flex flex-col items-center">
+          <span data-i18n="env_month" class="font-cinzel text-xs sm:text-sm tracking-[0.24em] text-ink-charcoal font-medium urdu-body-sm">JANUARY</span>
+          <div class="mt-1.5 flex items-center justify-center gap-3 sm:gap-4">
+            <div class="border-y border-ink-slate/50 py-1 px-2">
+              <span data-i18n="env_day" class="font-cinzel text-[11px] sm:text-xs tracking-[0.14em] text-ink-charcoal urdu-body-xs">WEDNESDAY</span>
+            </div>
+            <span class="font-cinzel text-3xl sm:text-4xl font-semibold text-ink-charcoal leading-none">20</span>
+            <div class="border-y border-ink-slate/50 py-1 px-2">
+              <span data-i18n="env_time" class="font-cinzel text-[11px] sm:text-xs tracking-[0.14em] text-ink-charcoal urdu-body-xs">07:00 PM</span>
+            </div>
+          </div>
+          <span class="font-cinzel text-xs sm:text-sm tracking-[0.26em] text-ink-charcoal font-medium mt-1.5">2027</span>
+        </div>
+
+        <!-- From Block matching Finalized Envelope (No Comma After COLONY) -->
+        <div class="mt-5 pt-4 border-t border-gold-champagne/30 max-w-xs mx-auto font-cinzel text-[9.5px] sm:text-[10px] tracking-[0.12em] text-ink-slate leading-relaxed space-y-0.5">
+          <p data-i18n="env_from_host" class="text-gold-deep font-semibold urdu-body-xs">FROM: MRS. AND MR. OWAIS KHAN</p>
+          <p data-i18n="addr_line1" class="urdu-body-xs">GUL MANZIL, COLUMBIA COLONY</p>
+          <p data-i18n="addr_line2" class="urdu-body-xs">NAGLA PATWARI, ALIGARH</p>
+          <p data-i18n-html="addr_mobile" class="urdu-body-xs">MOBILE: <span class="ltr-inline">9634607140, 8439437140</span></p>
+        </div>
+      </div>
+
+      <!-- Clean Champagne-Gold Open Invitation Button (No Music Icon) -->
+      <div class="relative z-10 mb-1 w-full flex flex-col items-center">
+        <button id="open-invite-btn" type="button" onclick="window.openWeddingInvitation && window.openWeddingInvitation()"
+                class="cta-pulse inline-flex items-center justify-center px-9 py-3.5 rounded-full bg-gradient-to-r from-gold-deep via-gold-antique to-gold-champagne text-ivory font-cinzel text-xs sm:text-sm tracking-[0.2em] uppercase shadow-lg hover:brightness-105 active:scale-[0.98] transition-all cursor-pointer">
+          <span data-i18n="open_btn">Open Invitation</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN MOBILE-FIRST DIGITAL INVITATION                                  -->
+  <!-- ===================================================================== -->
+  <main class="relative z-10 mx-auto w-full max-w-[480px] min-h-screen pearlescent-paper sm:my-6 sm:rounded-[2rem] shadow-[0_20px_60px_-15px_rgba(44,42,41,0.2)] border-x sm:border border-gold-champagne/40 overflow-hidden">
+
+    <!-- Translucent Soft Gold Watercolor Leaves along Left & Right Edges -->
+    <svg class="absolute top-52 -right-8 w-32 h-52 text-gold-champagne/25 pointer-events-none" viewBox="0 0 120 200" fill="currentColor">
+      <path d="M95 10 C55 30, 35 75, 52 115 C75 95, 105 55, 95 10 Z" opacity="0.55"/>
+      <path d="M110 95 C72 115, 58 158, 78 192 C102 170, 120 130, 110 95 Z" opacity="0.4"/>
+    </svg>
+    <svg class="absolute top-[540px] -left-10 w-32 h-52 text-gold-champagne/25 pointer-events-none -scale-x-100" viewBox="0 0 120 200" fill="currentColor">
+      <path d="M95 10 C55 30, 35 75, 52 115 C75 95, 105 55, 95 10 Z" opacity="0.55"/>
+      <path d="M110 95 C72 115, 58 158, 78 192 C102 170, 120 130, 110 95 Z" opacity="0.4"/>
+    </svg>
+
+    <!-- =================================================================== -->
+    <!-- 2. MAIN WEDDING RECEPTION INVITATION CARD                           -->
+    <!-- =================================================================== -->
+    <section id="top" class="relative px-5 pt-7 pb-6 reveal">
+      <div class="relative rounded-2xl pearlescent-paper luxury-frame px-5 sm:px-7 py-9 sm:py-11 text-center overflow-hidden">
+
+        <!-- Champagne-Gold Rose Line-Art (Top-Left Corner) -->
+        <svg class="absolute top-1.5 left-1.5 w-24 h-24 text-gold-antique/55 pointer-events-none" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.05">
+          <path d="M12 108 C16 62, 36 26, 108 12" stroke-opacity="0.45"/>
+          <path d="M36 38 C26 24, 48 14, 54 28 C60 42, 42 48, 36 38 Z" fill="rgba(197,160,89,0.1)"/>
+          <path d="M41 35 C37 28, 47 24, 49 31 C51 37, 43 39, 41 35 Z"/>
+          <path d="M22 68 C10 58, 22 44, 34 52 C40 56, 32 72, 22 68 Z" fill="rgba(197,160,89,0.14)"/>
+          <path d="M68 22 C78 10, 94 20, 82 32 C76 38, 62 30, 68 22 Z" fill="rgba(197,160,89,0.14)"/>
+        </svg>
+
+        <!-- Champagne-Gold Rose Line-Art (Bottom-Right Corner) -->
+        <svg class="absolute bottom-1.5 right-1.5 w-24 h-24 text-gold-antique/55 rotate-180 pointer-events-none" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.05">
+          <path d="M12 108 C16 62, 36 26, 108 12" stroke-opacity="0.45"/>
+          <path d="M36 38 C26 24, 48 14, 54 28 C60 42, 42 48, 36 38 Z" fill="rgba(197,160,89,0.1)"/>
+          <path d="M41 35 C37 28, 47 24, 49 31 C51 37, 43 39, 41 35 Z"/>
+          <path d="M22 68 C10 58, 22 44, 34 52 C40 56, 32 72, 22 68 Z" fill="rgba(197,160,89,0.14)"/>
+          <path d="M68 22 C78 10, 94 20, 82 32 C76 38, 62 30, 68 22 Z" fill="rgba(197,160,89,0.14)"/>
+        </svg>
+
+        <!-- Authentic Arabic Bismillah Calligraphy -->
+        <div class="relative z-10 mb-5">
+          <p dir="rtl" lang="ar" class="font-amiri text-2xl sm:text-3xl font-bold gold-foil-text leading-relaxed tracking-normal">
+            بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+          </p>
+          <p data-i18n="bismillah_sub" class="font-cormorant italic text-xs text-ink-slate/80 mt-0.5 urdu-body-xs">
+            In the name of Allah, the Most Gracious, the Most Merciful
+          </p>
+        </div>
+
+        <!-- Host & Invitation Wording (Matches Finalized Card) -->
+        <div class="relative z-10 space-y-1.5">
+          <p data-i18n="card_host" class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.2em] text-ink-charcoal urdu-title-lg">
+            OWAIS KHAN
+          </p>
+          <p data-i18n="card_host_so" class="font-cinzel text-[10.5px] sm:text-[11px] tracking-[0.18em] text-ink-slate urdu-body-sm">
+            S/O LATE MUNNA KHAN
+          </p>
+          <p data-i18n="card_solicits" class="font-cinzel text-[9.5px] sm:text-[10.5px] tracking-[0.14em] text-ink-slate pt-1.5 leading-relaxed max-w-[340px] mx-auto urdu-body-sm">
+            SOLICITS YOUR GRACIOUS PRESENCE ON THE AUSPICIOUS OCCASION OF THE
+          </p>
+          <h2 data-i18n="card_occasion" class="font-cinzel text-lg sm:text-xl font-semibold tracking-[0.2em] text-ink-charcoal pt-1 urdu-title-lg">
+            WEDDING RECEPTION
+          </h2>
+          <p data-i18n="card_of_son" class="font-cinzel text-[10.5px] sm:text-[11px] tracking-[0.18em] text-ink-slate urdu-body-sm">
+            OF HIS SON
+          </p>
+        </div>
+
+        <!-- Groom Name & Parents -->
+        <div class="relative z-10 mt-4">
+          <h1 data-i18n="groom_name" class="font-script text-5xl sm:text-[54px] gold-foil-text leading-tight py-1 urdu-name">
+            Sumair Khan
+          </h1>
+          <p data-i18n="groom_parents" class="font-cinzel text-[9.5px] sm:text-[10.5px] tracking-[0.14em] text-ink-slate mt-1 urdu-body-sm">
+            SON OF MS. SHAGUFTA &amp; MR. OWAIS KHAN
+          </p>
+        </div>
+
+        <!-- WITH Connector -->
+        <div class="relative z-10 my-3.5 flex items-center justify-center gap-3">
+          <span class="w-10 h-[1px] bg-gold-champagne/50"></span>
+          <span data-i18n="with_word" class="font-cinzel text-[11px] tracking-[0.22em] text-ink-charcoal urdu-body-sm">WITH</span>
+          <span class="w-10 h-[1px] bg-gold-champagne/50"></span>
+        </div>
+
+        <!-- Bride Name & Parents -->
+        <div class="relative z-10">
+          <h2 data-i18n="bride_name" class="font-script text-5xl sm:text-[54px] gold-foil-text leading-tight py-1 urdu-name">
+            Iqra Fatima
+          </h2>
+          <p data-i18n="bride_parents" class="font-cinzel text-[9.5px] sm:text-[10.5px] tracking-[0.13em] text-ink-slate mt-1 leading-relaxed urdu-body-sm">
+            DAUGHTER OF MS. RESHMA AND MR. DILSHAD KHAN
+          </p>
+        </div>
+
+        <!-- Date & Time -->
+        <div class="relative z-10 mt-6 space-y-1">
+          <p data-i18n="insha_allah" class="font-cinzel text-[11px] tracking-[0.22em] text-ink-charcoal font-medium urdu-body-sm">
+            INSHA ALLAH
+          </p>
+          <p data-i18n-html="card_datetime" class="font-cinzel text-[11px] sm:text-xs tracking-[0.14em] text-ink-charcoal font-medium urdu-body-sm">
+            ON WEDNESDAY 20TH JANUARY, 2027 <span class="text-gold-deep mx-1">|</span> 7 PM ONWARDS
+          </p>
+        </div>
+
+        <!-- Ornamental Scroll Flourish Divider -->
+        <div class="relative z-10 my-5 flex items-center justify-center">
+          <svg class="w-36 h-5 text-ink-charcoal/80" viewBox="0 0 180 24" fill="none" stroke="currentColor" stroke-width="1.2">
+            <line x1="6" y1="12" x2="62" y2="12" stroke-opacity="0.5"/>
+            <line x1="118" y1="12" x2="174" y2="12" stroke-opacity="0.5"/>
+            <path d="M68 12 C74 4, 84 4, 90 12 C96 20, 106 20, 112 12"/>
+            <path d="M68 12 C74 20, 84 20, 90 12 C96 4, 106 4, 112 12" stroke-opacity="0.6"/>
+            <circle cx="90" cy="12" r="2.2" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <!-- Venue Summary -->
+        <div class="relative z-10 space-y-1">
+          <p data-i18n="venue_name_caps" class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.18em] text-ink-charcoal urdu-title-lg">
+            ASHOK FARMHOUSE
+          </p>
+          <p data-i18n="venue_addr_near" class="font-cinzel text-[10px] sm:text-[11px] tracking-[0.14em] text-ink-slate urdu-body-sm">
+            NEAR FM TOWER, RADIO COLONY, ALIGARH
+          </p>
+        </div>
+
+        <!-- Hosted By Footer Inside Card -->
+        <div class="relative z-10 mt-6 pt-4 border-t border-gold-champagne/30 space-y-0.5 font-cinzel text-[10.5px] sm:text-[11px] tracking-[0.16em] text-ink-charcoal">
+          <p data-i18n="hosted_by" class="text-gold-deep font-semibold mb-1 urdu-body-sm">HOSTED BY</p>
+          <p data-i18n="host_owais" class="urdu-body-sm">OWAIS KHAN</p>
+          <p data-i18n="host_omair" class="urdu-body-sm">OMAIR KHAN</p>
+          <p dir="ltr" class="text-ink-slate pt-0.5 tracking-[0.14em]">9634607140 <span class="text-gold-deep mx-1">|</span> 8439437140</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. LIVE COUNTDOWN TIMER (TO BARAAT — 19 JAN 2027, 6:00 PM IST)      -->
+    <!-- =================================================================== -->
+    <section class="px-6 py-5 reveal">
+      <div class="rounded-2xl bg-cream/80 luxury-frame px-5 py-6 text-center">
+        <p data-i18n="cd_eyebrow" class="font-cormorant italic text-base text-gold-deep urdu-body-sm">Counting down the moments</p>
+        <h3 data-i18n="cd_heading" class="font-cinzel text-sm sm:text-base tracking-[0.22em] text-ink-charcoal uppercase mt-0.5 urdu-title-lg">
+          Until The Celebrations
+        </h3>
+
+        <div dir="ltr" class="mt-5 grid grid-cols-4 gap-2.5 sm:gap-3">
+          <div class="rounded-xl bg-ivory border border-gold-champagne/45 py-3 px-1 shadow-sm">
+            <span id="cd-days" class="block font-cinzel text-xl sm:text-2xl font-semibold text-ink-charcoal">00</span>
+            <span data-i18n="cd_days" class="block font-cinzel text-[9px] tracking-[0.16em] text-gold-deep uppercase mt-0.5 urdu-body-xs">Days</span>
+          </div>
+          <div class="rounded-xl bg-ivory border border-gold-champagne/45 py-3 px-1 shadow-sm">
+            <span id="cd-hours" class="block font-cinzel text-xl sm:text-2xl font-semibold text-ink-charcoal">00</span>
+            <span data-i18n="cd_hours" class="block font-cinzel text-[9px] tracking-[0.16em] text-gold-deep uppercase mt-0.5 urdu-body-xs">Hours</span>
+          </div>
+          <div class="rounded-xl bg-ivory border border-gold-champagne/45 py-3 px-1 shadow-sm">
+            <span id="cd-mins" class="block font-cinzel text-xl sm:text-2xl font-semibold text-ink-charcoal">00</span>
+            <span data-i18n="cd_mins" class="block font-cinzel text-[9px] tracking-[0.16em] text-gold-deep uppercase mt-0.5 urdu-body-xs">Mins</span>
+          </div>
+          <div class="rounded-xl bg-ivory border border-gold-champagne/45 py-3 px-1 shadow-sm">
+            <span id="cd-secs" class="block font-cinzel text-xl sm:text-2xl font-semibold text-ink-charcoal">00</span>
+            <span data-i18n="cd_secs" class="block font-cinzel text-[9px] tracking-[0.16em] text-gold-deep uppercase mt-0.5 urdu-body-xs">Secs</span>
+          </div>
+        </div>
+
+        <p id="countdown-note" data-i18n="cd_note" class="font-cormorant italic text-sm text-ink-slate mt-4 urdu-body-xs">
+          Baraat begins Tuesday, 19th January 2027 at 6:00 PM IST
+        </p>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. WEDDING CELEBRATIONS (BARAAT & WEDDING RECEPTION CARDS)          -->
+    <!-- =================================================================== -->
+    <section class="px-6 py-5 space-y-6 reveal">
+      <div class="text-center">
+        <p data-i18n="insha_allah_cap" class="font-cormorant italic text-base text-gold-deep urdu-body-sm">Insha Allah</p>
+        <h3 data-i18n="events_heading" class="font-cinzel text-base sm:text-lg tracking-[0.22em] text-ink-charcoal uppercase urdu-title-lg">
+          Wedding Events
+        </h3>
+        <div class="w-16 h-[1px] bg-gold-antique/60 mx-auto mt-2"></div>
+      </div>
+
+      <!-- Event Card 1: BARAAT (Matches Finalized Baraat Card) -->
+      <div class="relative rounded-2xl bg-ivory luxury-frame px-6 py-7 text-center overflow-hidden">
+        <!-- Delicate Gold Mosque Dome Emblem -->
+        <svg class="w-16 h-12 mx-auto text-gold-antique mb-2" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="1.3">
+          <path d="M40 7 C37 11, 37 15, 41 17 C38 17, 35 14, 36 10 C37 8, 38.5 7, 40 7 Z" fill="currentColor" fill-opacity="0.35"/>
+          <path d="M24 38 C24 25, 34 19, 40 16 C46 19, 56 25, 56 38"/>
+          <line x1="20" y1="38" x2="60" y2="38"/>
+          <path d="M12 52 V34 C12 31, 15 29, 15 29 C15 29, 18 31, 18 34 V52"/>
+          <path d="M62 52 V34 C62 31, 65 29, 65 29 C65 29, 68 31, 68 34 V52"/>
+          <path d="M22 52 V38 H58 V52"/>
+          <path d="M33 52 V45 C33 41, 40 39, 40 39 C40 39, 47 41, 47 45 V52"/>
+        </svg>
+
+        <p data-i18n="baraat_intro" class="font-cormorant text-base text-ink-slate urdu-body-sm">You are Cordially Invited to</p>
+        <h4 data-i18n="baraat_title" class="font-script text-5xl gold-foil-text leading-tight mt-0.5 urdu-name">Baraat</h4>
+
+        <div class="my-2.5 flex items-center justify-center gap-2">
+          <span class="w-10 h-[1px] bg-gold-champagne/60"></span>
+          <span data-i18n="on_word" class="font-cormorant italic text-sm text-ink-slate urdu-body-xs">on</span>
+          <span class="w-10 h-[1px] bg-gold-champagne/60"></span>
+        </div>
+
+        <p data-i18n-html="baraat_date" class="font-cormorant italic text-2xl text-ink-charcoal font-semibold urdu-title-lg">
+          Tuesday, 19<sup class="text-sm">th</sup> January, 2027
+        </p>
+
+        <div class="mt-3 space-y-0.5">
+          <p data-i18n="baraat_departure" class="font-cinzel text-xs sm:text-sm font-semibold tracking-[0.12em] text-ink-charcoal urdu-body-sm">
+            Departure of Baraat &ndash; 6:00 PM
+          </p>
+          <p data-i18n="baraat_from_res" class="font-cormorant italic text-base text-ink-slate urdu-body-sm">
+            from our residence to proceed for
+          </p>
+        </div>
+
+        <!-- Scalloped-Style Venue Highlight Pill -->
+        <div class="mt-4 mx-auto max-w-[290px] rounded-2xl border border-gold-antique/60 bg-cream/70 px-4 py-3">
+          <p data-i18n="venue_label" class="font-cinzel text-[10px] tracking-[0.2em] text-gold-deep uppercase urdu-body-xs">Venue</p>
+          <p data-i18n="venue_name_caps" class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.14em] text-ink-charcoal mt-0.5 urdu-title-lg">
+            ASHOK FARMHOUSE
+          </p>
+        </div>
+
+        <p data-i18n="venue_addr_fm" class="font-cormorant italic text-base text-ink-slate mt-3 urdu-body-sm">
+          FM Tower, Radio Colony, Aligarh
+        </p>
+
+        <button type="button" onclick="downloadICS('baraat')"
+                class="mt-5 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-gold-antique/70 bg-cream/70 text-ink-charcoal hover:bg-gold-antique hover:text-ivory font-cinzel text-[10.5px] tracking-[0.16em] uppercase transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+          </svg>
+          <span data-i18n="add_calendar">Add to Calendar</span>
+        </button>
+      </div>
+
+      <!-- Event Card 2: WEDDING RECEPTION -->
+      <div class="relative rounded-2xl bg-ivory luxury-frame px-6 py-7 text-center overflow-hidden">
+        <p data-i18n="rec_eyebrow" class="font-cinzel text-[10px] tracking-[0.24em] text-gold-deep uppercase urdu-body-xs">Celebration &amp; Dinner</p>
+        <h4 data-i18n="rec_title" class="font-script text-5xl gold-foil-text leading-tight mt-1 urdu-name">Wedding Reception</h4>
+
+        <div class="my-2.5 flex items-center justify-center gap-2">
+          <span class="w-10 h-[1px] bg-gold-champagne/60"></span>
+          <span data-i18n="on_word" class="font-cormorant italic text-sm text-ink-slate urdu-body-xs">on</span>
+          <span class="w-10 h-[1px] bg-gold-champagne/60"></span>
+        </div>
+
+        <p data-i18n-html="rec_date" class="font-cormorant italic text-2xl text-ink-charcoal font-semibold urdu-title-lg">
+          Wednesday, 20<sup class="text-sm">th</sup> January, 2027
+        </p>
+
+        <p data-i18n="rec_time" class="font-cinzel text-xs sm:text-sm font-semibold tracking-[0.16em] text-ink-charcoal mt-2 urdu-body-sm">
+          7:00 PM ONWARDS
+        </p>
+
+        <div class="mt-4 mx-auto max-w-[290px] rounded-2xl border border-gold-antique/60 bg-cream/70 px-4 py-3">
+          <p data-i18n="venue_label" class="font-cinzel text-[10px] tracking-[0.2em] text-gold-deep uppercase urdu-body-xs">Venue</p>
+          <p data-i18n="venue_name_caps" class="font-cinzel text-sm sm:text-base font-semibold tracking-[0.14em] text-ink-charcoal mt-0.5 urdu-title-lg">
+            ASHOK FARMHOUSE
+          </p>
+        </div>
+
+        <p data-i18n="venue_addr_near_title" class="font-cormorant italic text-base text-ink-slate mt-3 urdu-body-sm">
+          Near FM Tower, Radio Colony, Aligarh
+        </p>
+
+        <button type="button" onclick="downloadICS('reception')"
+                class="mt-5 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-gold-antique/70 bg-cream/70 text-ink-charcoal hover:bg-gold-antique hover:text-ivory font-cinzel text-[10.5px] tracking-[0.16em] uppercase transition-colors cursor-pointer">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5"/>
+          </svg>
+          <span data-i18n="add_calendar">Add to Calendar</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. VENUE & DIRECTIONS SECTION (OPEN IN GOOGLE MAPS BUTTON ONLY)     -->
+    <!-- =================================================================== -->
+    <section class="px-6 py-6 reveal">
+      <div class="rounded-2xl bg-cream/85 luxury-frame p-6 sm:p-7 text-center">
+        <div class="w-11 h-11 rounded-full bg-ivory border border-gold-champagne/60 flex items-center justify-center mx-auto mb-3 text-gold-deep">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+          </svg>
+        </div>
+
+        <p data-i18n="venue_dir_label" class="font-cinzel text-[11px] tracking-[0.24em] text-gold-deep uppercase urdu-body-xs">Venue &amp; Directions</p>
+        <h3 data-i18n="venue_name_title" class="font-cinzel text-xl font-semibold tracking-[0.14em] text-ink-charcoal mt-1 urdu-title-lg">
+          Ashok Farmhouse
+        </h3>
+        <p data-i18n="venue_addr_near_title" class="font-cormorant text-lg text-ink-slate mt-1 urdu-body-sm">
+          Near FM Tower, Radio Colony, Aligarh
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Ashok+Farmhouse+Near+FM+Tower+Radio+Colony+Aligarh"
+           target="_blank" rel="noopener noreferrer"
+           class="mt-5 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-gold-deep via-gold-antique to-gold-champagne text-ivory font-cinzel text-xs tracking-[0.15em] uppercase shadow-md hover:brightness-105 transition-all">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z"/>
+          </svg>
+          <span data-i18n="open_maps">Open in Google Maps</span>
+        </a>
+
+        <!-- Residence Note -->
+        <div class="mt-6 pt-4 border-t border-gold-champagne/35">
+          <p data-i18n="residence_label" class="font-cinzel text-[10px] tracking-[0.2em] text-gold-deep uppercase font-semibold urdu-body-xs">Residence</p>
+          <p data-i18n-html="residence_text" class="font-cormorant text-base text-ink-charcoal mt-1 leading-snug urdu-body-sm">
+            From Mrs. and Mr. Owais Khan<br/>
+            Gul Manzil, Columbia Colony<br/>
+            Nagla Patwari, Aligarh
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. HOSTED BY CONTACTS & INTERACTIVE BLESSINGS / ATTENDANCE FORM     -->
+    <!-- =================================================================== -->
+    <section id="hosted-by" class="px-6 py-6 reveal">
+      <div class="rounded-2xl bg-ivory luxury-frame p-6 sm:p-7">
+
+        <!-- HOSTED BY Contact Cards -->
+        <div class="text-center mb-5">
+          <p data-i18n="warm_regards" class="font-cormorant italic text-base text-gold-deep urdu-body-sm">With warm regards</p>
+          <h3 data-i18n="hosted_by" class="font-cinzel text-lg tracking-[0.22em] text-ink-charcoal uppercase urdu-title-lg">HOSTED BY</h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
+          <!-- Owais Khan -->
+          <div class="rounded-xl bg-cream/75 border border-gold-champagne/45 p-4 text-center">
+            <p data-i18n="host_owais" class="font-cinzel text-xs font-semibold tracking-[0.14em] text-ink-charcoal urdu-body-sm">OWAIS KHAN</p>
+            <p dir="ltr" class="font-cormorant text-base text-ink-slate mt-0.5">+91 9634607140</p>
+            <div class="mt-3 flex items-center justify-center gap-2">
+              <a href="tel:+919634607140"
+                 class="px-3.5 py-1.5 rounded-full bg-ivory border border-gold-champagne/55 text-ink-charcoal hover:border-gold-deep font-cinzel text-[10px] tracking-wider uppercase transition-colors">
+                <span data-i18n="btn_call">Call</span>
+              </a>
+              <a href="https://wa.me/919634607140" target="_blank" rel="noopener noreferrer"
+                 class="px-3.5 py-1.5 rounded-full bg-gold-antique text-ivory hover:bg-gold-deep font-cinzel text-[10px] tracking-wider uppercase transition-colors">
+                <span data-i18n="btn_whatsapp">WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Omair Khan -->
+          <div class="rounded-xl bg-cream/75 border border-gold-champagne/45 p-4 text-center">
+            <p data-i18n="host_omair" class="font-cinzel text-xs font-semibold tracking-[0.14em] text-ink-charcoal urdu-body-sm">OMAIR KHAN</p>
+            <p dir="ltr" class="font-cormorant text-base text-ink-slate mt-0.5">+91 8439437140</p>
+            <div class="mt-3 flex items-center justify-center gap-2">
+              <a href="tel:+918439437140"
+                 class="px-3.5 py-1.5 rounded-full bg-ivory border border-gold-champagne/55 text-ink-charcoal hover:border-gold-deep font-cinzel text-[10px] tracking-wider uppercase transition-colors">
+                <span data-i18n="btn_call">Call</span>
+              </a>
+              <a href="https://wa.me/918439437140" target="_blank" rel="noopener noreferrer"
+                 class="px-3.5 py-1.5 rounded-full bg-gold-antique text-ivory hover:bg-gold-deep font-cinzel text-[10px] tracking-wider uppercase transition-colors">
+                <span data-i18n="btn_whatsapp">WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Blessings & Attendance Confirmation Form -->
+        <div class="pt-6 border-t border-gold-champagne/35">
+          <div class="text-center mb-5">
+            <p data-i18n="form_eyebrow" class="font-cormorant italic text-base text-gold-deep urdu-body-sm">Share your duas &amp; confirm attendance</p>
+            <h4 data-i18n="form_heading" class="font-cinzel text-sm tracking-[0.2em] text-ink-charcoal uppercase mt-0.5 urdu-title-lg">Blessings &amp; Attendance</h4>
+          </div>
+
+          <form id="attendance-form" class="space-y-4">
+            <div>
+              <label for="guest-name" data-i18n="label_name" class="block font-cinzel text-[11px] tracking-[0.14em] text-ink-charcoal uppercase mb-1.5 urdu-body-xs">
+                Guest Name *
+              </label>
+              <input id="guest-name" type="text" required placeholder="e.g. Mr. & Mrs. Ahmad"
+                     class="w-full rounded-xl bg-cream/60 border border-gold-champagne/50 px-4 py-2.5 text-base font-cormorant text-ink-charcoal placeholder:text-ink-slate/60 focus:outline-none focus:border-gold-deep focus:ring-1 focus:ring-gold-deep" />
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="guest-event" data-i18n="label_attending" class="block font-cinzel text-[11px] tracking-[0.14em] text-ink-charcoal uppercase mb-1.5 urdu-body-xs">
+                  Attending
+                </label>
+                <select id="guest-event"
+                        class="w-full rounded-xl bg-cream/60 border border-gold-champagne/50 px-4 py-2.5 text-base font-cormorant text-ink-charcoal focus:outline-none focus:border-gold-deep">
+                  <option value="Both (Baraat & Wedding Reception)" data-i18n="opt_both" selected>Both</option>
+                  <option value="Baraat (19th Jan 2027)" data-i18n="opt_baraat">Baraat</option>
+                  <option value="Wedding Reception (20th Jan 2027)" data-i18n="opt_reception">Reception</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="guest-count" data-i18n="label_guests" class="block font-cinzel text-[11px] tracking-[0.14em] text-ink-charcoal uppercase mb-1.5 urdu-body-xs">
+                  Number of Guests
+                </label>
+                <select id="guest-count"
+                        class="w-full rounded-xl bg-cream/60 border border-gold-champagne/50 px-4 py-2.5 text-base font-cormorant text-ink-charcoal focus:outline-none focus:border-gold-deep">
+                  <option value="1" data-i18n="opt_g1">1 Guest</option>
+                  <option value="2" data-i18n="opt_g2" selected>2 Guests</option>
+                  <option value="3" data-i18n="opt_g3">3 Guests</option>
+                  <option value="4" data-i18n="opt_g4">4 Guests</option>
+                  <option value="5+" data-i18n="opt_g5">5+ Guests (Family)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="guest-dua" data-i18n="label_dua" class="block font-cinzel text-[11px] tracking-[0.14em] text-ink-charcoal uppercase mb-1.5 urdu-body-xs">
+                Dua / Blessings Message
+              </label>
+              <textarea id="guest-dua" rows="2" placeholder="Barakallahu lakuma... Wishing Sumair & Iqra a blessed life together."
+                        class="w-full rounded-xl bg-cream/60 border border-gold-champagne/50 px-4 py-2.5 text-base font-cormorant text-ink-charcoal placeholder:text-ink-slate/60 focus:outline-none focus:border-gold-deep resize-none"></textarea>
+            </div>
+
+            <button type="submit"
+                    class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-gold-deep via-gold-antique to-gold-champagne text-ivory font-cinzel text-xs tracking-[0.16em] uppercase shadow-md hover:brightness-105 active:scale-[0.99] transition-all cursor-pointer">
+              <span data-i18n="btn_confirm">Confirm Attendance</span>
+            </button>
+          </form>
+
+          <!-- Instant On-Page Thank-You Confirmation & Send via WhatsApp -->
+          <div id="attendance-success" class="hidden mt-5 rounded-xl bg-cream border border-gold-champagne/60 p-5 text-center space-y-3">
+            <p data-i18n="success_title" class="font-cinzel text-xs tracking-[0.18em] text-gold-deep uppercase font-semibold urdu-body-sm">JazakAllah Khair!</p>
+            <p id="attendance-success-msg" class="font-cormorant italic text-base text-ink-charcoal urdu-body-sm"></p>
+            <button id="whatsapp-send-btn" type="button"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-ink-charcoal text-ivory hover:bg-ink-slate font-cinzel text-[11px] tracking-[0.15em] uppercase transition-colors cursor-pointer">
+              <span data-i18n="btn_send_wa">Send via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. FOOTER (FINALIZED 'FROM' ADDRESS & SHARE)                        -->
+    <!-- =================================================================== -->
+    <footer class="relative px-6 pt-6 pb-14 text-center reveal">
+      <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gold-antique/70 to-transparent mx-auto mb-6"></div>
+
+      <div class="space-y-1 font-cinzel text-[11px] tracking-[0.14em] text-ink-charcoal leading-relaxed">
+        <p data-i18n="footer_from" class="text-gold-deep font-semibold urdu-body-xs">FROM:</p>
+        <p data-i18n="footer_hosts" class="font-semibold text-xs urdu-body-sm">MRS. AND MR. OWAIS KHAN</p>
+        <p data-i18n="addr_line1" class="text-ink-slate urdu-body-xs">GUL MANZIL, COLUMBIA COLONY</p>
+        <p data-i18n="addr_line2" class="text-ink-slate urdu-body-xs">NAGLA PATWARI, ALIGARH</p>
+        <p data-i18n-html="addr_mobile" class="text-ink-slate urdu-body-xs">MOBILE: <span class="ltr-inline">9634607140, 8439437140</span></p>
+      </div>
+
+      <div class="mt-7 flex items-center justify-center gap-3 flex-wrap">
+        <button id="share-btn" type="button"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-ink-charcoal text-ivory hover:bg-ink-slate font-cinzel text-[11px] tracking-[0.16em] uppercase shadow-sm transition-colors cursor-pointer">
+          <span data-i18n="btn_share">Share Invitation</span>
+        </button>
+        <a href="#top"
+           class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full border border-gold-antique/60 text-gold-deep hover:bg-cream font-cinzel text-[11px] tracking-[0.16em] uppercase transition-colors">
+          <span data-i18n="btn_top">Back to Top</span>
+        </a>
+      </div>
+
+      <p data-i18n="footer_couple" class="font-script text-3xl gold-foil-text mt-8 urdu-name">Sumair &amp; Iqra</p>
+    </footer>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: BILINGUAL ENGINE, ENVELOPE REVEAL, NASHEED, COUNTDOWN     -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      // -------------------------------------------------------------------
+      // 0. Bilingual Dictionary & Instant Language Switcher (EN <-> اردو)
+      // -------------------------------------------------------------------
+      const TRANSLATIONS = {
+        en: {
+          page_title: 'Sumair Khan & Iqra Fatima — Wedding Invitation',
+          env_title: 'INVITATION',
+          env_couple: 'Sumair <span class="text-3xl align-middle font-cormorant italic text-gold-deep">&ndash;</span> Iqra',
+          env_month: 'JANUARY',
+          env_day: 'WEDNESDAY',
+          env_time: '07:00 PM',
+          env_from_host: 'FROM: MRS. AND MR. OWAIS KHAN',
+          addr_line1: 'GUL MANZIL, COLUMBIA COLONY',
+          addr_line2: 'NAGLA PATWARI, ALIGARH',
+          addr_mobile: 'MOBILE: <span class="ltr-inline">9634607140, 8439437140</span>',
+          open_btn: 'Open Invitation',
+          bismillah_sub: 'In the name of Allah, the Most Gracious, the Most Merciful',
+          card_host: 'OWAIS KHAN',
+          card_host_so: 'S/O LATE MUNNA KHAN',
+          card_solicits: 'SOLICITS YOUR GRACIOUS PRESENCE ON THE AUSPICIOUS OCCASION OF THE',
+          card_occasion: 'WEDDING RECEPTION',
+          card_of_son: 'OF HIS SON',
+          groom_name: 'Sumair Khan',
+          groom_parents: 'SON OF MS. SHAGUFTA & MR. OWAIS KHAN',
+          with_word: 'WITH',
+          bride_name: 'Iqra Fatima',
+          bride_parents: 'DAUGHTER OF MS. RESHMA AND MR. DILSHAD KHAN',
+          insha_allah: 'INSHA ALLAH',
+          insha_allah_cap: 'Insha Allah',
+          card_datetime: 'ON WEDNESDAY 20TH JANUARY, 2027 <span class="text-gold-deep mx-1">|</span> 7 PM ONWARDS',
+          venue_name_caps: 'ASHOK FARMHOUSE',
+          venue_name_title: 'Ashok Farmhouse',
+          venue_addr_near: 'NEAR FM TOWER, RADIO COLONY, ALIGARH',
+          venue_addr_near_title: 'Near FM Tower, Radio Colony, Aligarh',
+          venue_addr_fm: 'FM Tower, Radio Colony, Aligarh',
+          hosted_by: 'HOSTED BY',
+          host_owais: 'OWAIS KHAN',
+          host_omair: 'OMAIR KHAN',
+          cd_eyebrow: 'Counting down the moments',
+          cd_heading: 'Until The Celebrations',
+          cd_days: 'Days',
+          cd_hours: 'Hours',
+          cd_mins: 'Mins',
+          cd_secs: 'Secs',
+          cd_note: 'Baraat begins Tuesday, 19th January 2027 at 6:00 PM IST',
+          cd_started: 'Alhamdulillah — The Wedding Celebrations Have Begun!',
+          events_heading: 'Wedding Events',
+          baraat_intro: 'You are Cordially Invited to',
+          baraat_title: 'Baraat',
+          on_word: 'on',
+          baraat_date: 'Tuesday, 19<sup class="text-sm">th</sup> January, 2027',
+          baraat_departure: 'Departure of Baraat – 6:00 PM',
+          baraat_from_res: 'from our residence to proceed for',
+          venue_label: 'Venue',
+          add_calendar: 'Add to Calendar',
+          rec_eyebrow: 'Celebration & Dinner',
+          rec_title: 'Wedding Reception',
+          rec_date: 'Wednesday, 20<sup class="text-sm">th</sup> January, 2027',
+          rec_time: '7:00 PM ONWARDS',
+          venue_dir_label: 'Venue & Directions',
+          open_maps: 'Open in Google Maps',
+          residence_label: 'Residence',
+          residence_text: 'From Mrs. and Mr. Owais Khan<br/>Gul Manzil, Columbia Colony<br/>Nagla Patwari, Aligarh',
+          warm_regards: 'With warm regards',
+          btn_call: 'Call',
+          btn_whatsapp: 'WhatsApp',
+          form_eyebrow: 'Share your duas & confirm attendance',
+          form_heading: 'Blessings & Attendance',
+          label_name: 'Guest Name *',
+          ph_name: 'e.g. Mr. & Mrs. Ahmad',
+          label_attending: 'Attending',
+          opt_both: 'Both',
+          opt_baraat: 'Baraat',
+          opt_reception: 'Reception',
+          label_guests: 'Number of Guests',
+          opt_g1: '1 Guest',
+          opt_g2: '2 Guests',
+          opt_g3: '3 Guests',
+          opt_g4: '4 Guests',
+          opt_g5: '5+ Guests (Family)',
+          label_dua: 'Dua / Blessings Message',
+          ph_dua: 'Barakallahu lakuma... Wishing Sumair & Iqra a blessed life together.',
+          btn_confirm: 'Confirm Attendance',
+          success_title: 'JazakAllah Khair!',
+          btn_send_wa: 'Send via WhatsApp',
+          footer_from: 'FROM:',
+          footer_hosts: 'MRS. AND MR. OWAIS KHAN',
+          btn_share: 'Share Invitation',
+          btn_top: 'Back to Top',
+          footer_couple: 'Sumair & Iqra',
+          toast_cal: 'Calendar invite downloaded!',
+          toast_cal_err: 'Unable to download calendar file in this preview.',
+          toast_name_req: 'Please enter your name first.',
+          toast_confirmed: 'Attendance confirmed! JazakAllah Khair.',
+          toast_copied: 'Invitation details copied to clipboard!',
+          toast_copy_fallback: 'Copy the page link from your browser to share!'
+        },
+        ur: {
+          page_title: 'سمیر خان اور اقرا فاطمہ — دعوتِ شادی',
+          env_title: 'دعوت نامہ',
+          env_couple: 'سمیر <span class="text-2xl align-middle text-gold-deep mx-1">و</span> اقرا',
+          env_month: 'جنوری',
+          env_day: 'بدھ',
+          env_time: 'شام 7:00 بجے',
+          env_from_host: 'از جانب: محترمہ و جناب اویس خان',
+          addr_line1: 'گل منزل، کولمبیا کالونی',
+          addr_line2: 'نگلہ پٹواری، علی گڑھ',
+          addr_mobile: 'موبائل: <span class="ltr-inline">9634607140, 8439437140</span>',
+          open_btn: 'دعوت نامہ کھولیں',
+          bismillah_sub: 'شروع اللہ کے نام سے جو بڑا مہربان نہایت رحم والا ہے',
+          card_host: 'اویس خان',
+          card_host_so: 'ولدِ مرحوم منّا خان',
+          card_solicits: 'آپ کو اپنے فرزندِ ارجمند کی پُرمسرت تقریب میں شرکت کی پُرخلوص دعوت دیتے ہیں',
+          card_occasion: 'تقریبِ استقبالیہ',
+          card_of_son: 'برائے فرزندِ ارجمند',
+          groom_name: 'سمیر خان',
+          groom_parents: 'فرزندِ محترمہ شگفتہ اور جناب اویس خان',
+          with_word: 'ہمراہ',
+          bride_name: 'اقرا فاطمہ',
+          bride_parents: 'دخترِ محترمہ ریشما اور جناب دلشاد خان',
+          insha_allah: 'ان شاء اللہ',
+          insha_allah_cap: 'ان شاء اللہ',
+          card_datetime: 'بروز بدھ، 20 جنوری 2027ء <span class="text-gold-deep mx-1">|</span> شام 7:00 بجے سے',
+          venue_name_caps: 'اشوک فارم ہاؤس',
+          venue_name_title: 'اشوک فارم ہاؤس',
+          venue_addr_near: 'نزد ایف ایم ٹاور، ریڈیو کالونی، علی گڑھ',
+          venue_addr_near_title: 'نزد ایف ایم ٹاور، ریڈیو کالونی، علی گڑھ',
+          venue_addr_fm: 'ایف ایم ٹاور، ریڈیو کالونی، علی گڑھ',
+          hosted_by: 'میزبان',
+          host_owais: 'اویس خان',
+          host_omair: 'عمیر خان',
+          cd_eyebrow: 'خوشیوں کے لمحات کا انتظار',
+          cd_heading: 'تقریبات کے آغاز میں باقی وقت',
+          cd_days: 'دن',
+          cd_hours: 'گھنٹے',
+          cd_mins: 'منٹ',
+          cd_secs: 'سیکنڈ',
+          cd_note: 'بارات بروز منگل، 19 جنوری 2027ء شام 6:00 بجے روانہ ہوگی',
+          cd_started: 'الحمدللہ — شادی کی تقریبات کا آغاز ہو چکا ہے!',
+          events_heading: 'شادی کی تقریبات',
+          baraat_intro: 'آپ کو پُرخلوص دعوت دی جاتی ہے',
+          baraat_title: 'بارات',
+          on_word: 'بروز',
+          baraat_date: 'منگل، 19 جنوری 2027ء',
+          baraat_departure: 'روانگیِ بارات — شام 6:00 بجے',
+          baraat_from_res: 'ہماری رہائش گاہ سے برائے',
+          venue_label: 'بمقام',
+          add_calendar: 'کیلنڈر میں شامل کریں',
+          rec_eyebrow: 'تقریب اور ضیافت',
+          rec_title: 'تقریبِ استقبالیہ',
+          rec_date: 'بدھ، 20 جنوری 2027ء',
+          rec_time: 'شام 7:00 بجے سے',
+          venue_dir_label: 'بمقام اور راستہ',
+          open_maps: 'گوگل میپس پر کھولیں',
+          residence_label: 'رہائش گاہ',
+          residence_text: 'از جانب: محترمہ و جناب اویس خان<br/>گل منزل، کولمبیا کالونی<br/>نگلہ پٹواری، علی گڑھ',
+          warm_regards: 'پُرخلوص جذبات کے ساتھ',
+          btn_call: 'کال کریں',
+          btn_whatsapp: 'واٹس ایپ',
+          form_eyebrow: 'اپنی دعاؤں اور شرکت کی اطلاع سے نوازیں',
+          form_heading: 'دعائیں اور شرکت کی تصدیق',
+          label_name: 'مہمان کا نام *',
+          ph_name: 'مثلاً جناب و محترمہ احمد',
+          label_attending: 'شرکت کی تقریب',
+          opt_both: 'دونوں تقریبات',
+          opt_baraat: 'بارات',
+          opt_reception: 'تقریبِ استقبالیہ',
+          label_guests: 'مہمانوں کی تعداد',
+          opt_g1: '1 مہمان',
+          opt_g2: '2 مہمان',
+          opt_g3: '3 مہمان',
+          opt_g4: '4 مہمان',
+          opt_g5: '5 یا زائد مہمان (اہلِ خانہ)',
+          label_dua: 'دعائیہ پیغام',
+          ph_dua: 'بارک اللہ لکما... سمیر اور اقرا کے لیے نیک تمنائیں اور دعائیں۔',
+          btn_confirm: 'شرکت کی تصدیق کریں',
+          success_title: 'جزاک اللہ خیر!',
+          btn_send_wa: 'واٹس ایپ پر بھیجیں',
+          footer_from: 'از جانب:',
+          footer_hosts: 'محترمہ و جناب اویس خان',
+          btn_share: 'دعوت نامہ شیئر کریں',
+          btn_top: 'اوپر جائیں',
+          footer_couple: 'سمیر اور اقرا',
+          toast_cal: 'کیلنڈر دعوت ڈاؤن لوڈ ہو گئی!',
+          toast_cal_err: 'اس پیش نظارہ میں کیلنڈر فائل ڈاؤن لوڈ نہیں ہو سکی۔',
+          toast_name_req: 'براہِ کرم پہلے اپنا نام درج کریں۔',
+          toast_confirmed: 'شرکت کی تصدیق ہو گئی! جزاک اللہ خیر۔',
+          toast_copied: 'دعوت نامے کی تفصیلات کاپی ہو گئیں!',
+          toast_copy_fallback: 'شیئر کرنے کے لیے براؤزر سے لنک کاپی کریں!'
+        }
+      };
+
+      let currentLang = 'en';
+      const floatingLangBar = document.getElementById('floating-lang-bar');
+      const mainContainer = document.querySelector('main');
+      const splashCard = document.getElementById('splash-card');
+      const guestNameInput = document.getElementById('guest-name');
+      const guestDuaInput = document.getElementById('guest-dua');
+
+      function setLanguage(lang) {
+        currentLang = lang === 'ur' ? 'ur' : 'en';
+        const dict = TRANSLATIONS[currentLang];
+        const isUrdu = currentLang === 'ur';
+
+        document.documentElement.lang = isUrdu ? 'ur' : 'en';
+        document.title = dict.page_title;
+        document.body.classList.toggle('urdu-mode', isUrdu);
+
+        if (mainContainer) mainContainer.setAttribute('dir', isUrdu ? 'rtl' : 'ltr');
+        if (splashCard) splashCard.setAttribute('dir', isUrdu ? 'rtl' : 'ltr');
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key] !== undefined) el.textContent = dict[key];
+        });
+
+        document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n-html');
+          if (dict[key] !== undefined) el.innerHTML = dict[key];
+        });
+
+        if (guestNameInput) guestNameInput.placeholder = dict.ph_name;
+        if (guestDuaInput) guestDuaInput.placeholder = dict.ph_dua;
+
+        document.querySelectorAll('[data-lang-choice]').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-lang-choice') === currentLang);
+        });
+
+        if (typeof updateCountdown === 'function') updateCountdown();
+      }
+
+      document.querySelectorAll('[data-lang-choice]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLanguage(btn.getAttribute('data-lang-choice'));
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 1. Toast Notification Helper (Calendar, RSVP & Share Feedback)
+      // -------------------------------------------------------------------
+      const toastBanner = document.getElementById('toast-banner');
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toastBanner) return;
+        clearTimeout(toastTimer);
+        toastBanner.textContent = message;
+        toastBanner.classList.remove('opacity-0', '-translate-y-3', 'pointer-events-none');
+        toastBanner.classList.add('opacity-100', 'translate-y-0');
+        toastTimer = setTimeout(function () {
+          toastBanner.classList.remove('opacity-100', 'translate-y-0');
+          toastBanner.classList.add('opacity-0', '-translate-y-3', 'pointer-events-none');
+        }, 3200);
+      }
+
+      // -------------------------------------------------------------------
+      // 2. Vocals-Only Wedding Nasheed Controller (Muhammad Al Muqit)
+      //    Loops smoothly across the vocal verses (0:20 – 2:35)
+      // -------------------------------------------------------------------
+      const ARCHIVE_ITEM_ID = 'y-2mate.com-new-wedding-nasheed-music-free-muhammad-al-muqit';
+      const VERSE_START_SEC = 20;
+      const VERSE_END_SEC = 155;
+
+      const audioEl = document.getElementById('nasheedAudio');
+      const musicToggleBtn = document.getElementById('music-toggle-btn');
+      const iconPlaying = document.getElementById('music-icon-playing');
+      const iconMuted = document.getElementById('music-icon-muted');
+
+      let isPlaying = false;
+      let userMuted = false;
+      let fadeInterval = null;
+      let hasSeekedStart = false;
+      let invitationOpened = false;
+
+      // Resolve exact MP3 filename from Internet Archive while envelope is shown
+      function resolveExactNasheedSource() {
+        if (!audioEl || typeof fetch !== 'function') return;
+        fetch('https://archive.org/metadata/' + ARCHIVE_ITEM_ID + '/files')
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
+            if (!data || !Array.isArray(data.result)) return;
+            const mp3File = data.result.find(function (f) {
+              return f && typeof f.name === 'string' && /\.mp3$/i.test(f.name);
+            }) || data.result.find(function (f) {
+              return f && typeof f.name === 'string' && /\.ogg$/i.test(f.name);
+            });
+            if (!mp3File) return;
+
+            const exactUrl = 'https://archive.org/download/' + ARCHIVE_ITEM_ID + '/' + encodeURIComponent(mp3File.name);
+            if (audioEl.currentSrc !== exactUrl && audioEl.src !== exactUrl) {
+              hasSeekedStart = false;
+              audioEl.src = exactUrl;
+              audioEl.load();
+              if (invitationOpened && !userMuted) {
+                startNasheed();
+              }
+            }
+          })
+          .catch(function () {});
+      }
+      resolveExactNasheedSource();
+
+      function updateMusicButtonUI() {
+        if (!iconPlaying || !iconMuted) return;
+        if (isPlaying) {
+          iconPlaying.classList.remove('hidden');
+          iconMuted.classList.add('hidden');
+        } else {
+          iconPlaying.classList.add('hidden');
+          iconMuted.classList.remove('hidden');
+        }
+      }
+
+      function fadeAudioIn(targetVol, durationMs) {
+        if (!audioEl) return;
+        clearInterval(fadeInterval);
+        const goal = targetVol || 0.9;
+        const ms = durationMs || 1500;
+        const startVol = 0.15;
+        try { audioEl.volume = startVol; } catch (_) {}
+
+        const steps = 25;
+        const stepTime = ms / steps;
+        const increment = (goal - startVol) / steps;
+        let current = startVol;
+
+        fadeInterval = setInterval(function () {
+          current += increment;
+          if (current >= goal) {
+            try { audioEl.volume = goal; } catch (_) {}
+            clearInterval(fadeInterval);
+          } else {
+            try { audioEl.volume = current; } catch (_) {}
+          }
+        }, stepTime);
+      }
+
+      if (audioEl) {
+        audioEl.addEventListener('loadedmetadata', function () {
+          if (!hasSeekedStart && audioEl.duration > VERSE_START_SEC) {
+            try {
+              audioEl.currentTime = VERSE_START_SEC;
+              hasSeekedStart = true;
+            } catch (_) {}
+          }
+        });
+
+        audioEl.addEventListener('timeupdate', function () {
+          if (!isPlaying) return;
+          const endBound = audioEl.duration ? Math.min(VERSE_END_SEC, audioEl.duration - 0.5) : VERSE_END_SEC;
+          if (audioEl.currentTime >= endBound) {
+            try {
+              audioEl.currentTime = audioEl.duration > VERSE_START_SEC ? VERSE_START_SEC : 0;
+            } catch (_) {}
+          }
+        });
+
+        audioEl.addEventListener('ended', function () {
+          if (userMuted) return;
+          try {
+            audioEl.currentTime = audioEl.duration > VERSE_START_SEC ? VERSE_START_SEC : 0;
+            audioEl.play().catch(function () {});
+          } catch (_) {}
+        });
+
+        audioEl.addEventListener('playing', function () {
+          isPlaying = true;
+          updateMusicButtonUI();
+        });
+
+        audioEl.addEventListener('pause', function () {
+          isPlaying = false;
+          updateMusicButtonUI();
+        });
+      }
+
+      function startNasheed() {
+        if (!audioEl) return;
+        userMuted = false;
+
+        if (audioEl.readyState >= 1 && !hasSeekedStart && audioEl.duration > VERSE_START_SEC) {
+          try {
+            audioEl.currentTime = VERSE_START_SEC;
+            hasSeekedStart = true;
+          } catch (_) {}
+        }
+
+        try {
+          const playPromise = audioEl.play();
+          if (playPromise && typeof playPromise.then === 'function') {
+            playPromise.then(function () {
+              isPlaying = true;
+              updateMusicButtonUI();
+              fadeAudioIn(0.9, 1500);
+            }).catch(function () {
+              isPlaying = false;
+              updateMusicButtonUI();
+            });
+          } else {
+            isPlaying = true;
+            updateMusicButtonUI();
+            fadeAudioIn(0.9, 1500);
+          }
+        } catch (_) {
+          isPlaying = false;
+          updateMusicButtonUI();
+        }
+      }
+
+      function pauseNasheed(isUserAction) {
+        clearInterval(fadeInterval);
+        if (isUserAction) userMuted = true;
+        isPlaying = false;
+        try {
+          if (audioEl && !audioEl.paused) audioEl.pause();
+        } catch (_) {}
+        updateMusicButtonUI();
+      }
+
+      if (musicToggleBtn) {
+        musicToggleBtn.addEventListener('click', function () {
+          if (isPlaying) {
+            pauseNasheed(true);
+          } else {
+            startNasheed();
+          }
+        });
+      }
+
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          if (isPlaying) pauseNasheed(false);
+        } else if (!userMuted && invitationOpened) {
+          startNasheed();
+        }
+      });
+
+      // -------------------------------------------------------------------
+      // 3. Opening Envelope Splash Screen Handler
+      // -------------------------------------------------------------------
+      const splashEl = document.getElementById('envelope-splash');
+      const openBtn = document.getElementById('open-invite-btn');
+
+      function openWeddingInvitation() {
+        if (invitationOpened) return;
+        invitationOpened = true;
+
+        // Close envelope splash & unlock vertical scrolling
+        if (splashEl) {
+          splashEl.classList.add('is-open');
+          setTimeout(function () {
+            splashEl.style.display = 'none';
+          }, 850);
+        }
+        document.body.classList.remove('splash-locked');
+
+        // Reveal minimal floating audio button & top-right language switcher
+        if (musicToggleBtn) {
+          musicToggleBtn.classList.remove('hidden');
+          musicToggleBtn.classList.add('flex');
+        }
+        if (floatingLangBar) {
+          floatingLangBar.classList.remove('hidden');
+          floatingLangBar.classList.add('flex');
+        }
+
+        // Immediately reveal visible sections
+        revealVisibleElements();
+
+        // Start vocals-only Wedding Nasheed
+        try {
+          startNasheed();
+        } catch (_) {}
+      }
+
+      window.openWeddingInvitation = openWeddingInvitation;
+      if (openBtn) {
+        openBtn.addEventListener('click', openWeddingInvitation);
+      }
+
+      // -------------------------------------------------------------------
+      // 4. Scroll Reveal Animations
+      // -------------------------------------------------------------------
+      const revealEls = document.querySelectorAll('.reveal');
+
+      function revealVisibleElements() {
+        const vh = window.innerHeight || document.documentElement.clientHeight;
+        revealEls.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < vh * 0.96) {
+            el.classList.add('visible');
+          }
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+      window.addEventListener('scroll', revealVisibleElements, { passive: true });
+      revealVisibleElements();
+
+      // -------------------------------------------------------------------
+      // 5. Live Countdown Timer to Baraat (Tue, 19 Jan 2027, 6:00 PM IST)
+      // -------------------------------------------------------------------
+      const targetTime = new Date('2027-01-19T18:00:00+05:30').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMins = document.getElementById('cd-mins');
+      const elSecs = document.getElementById('cd-secs');
+      const elNote = document.getElementById('countdown-note');
+
+      function pad(n) {
+        return String(Math.max(0, Math.floor(n))).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const diff = targetTime - Date.now();
+        const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+        if (diff <= 0) {
+          if (elDays) elDays.textContent = '00';
+          if (elHours) elHours.textContent = '00';
+          if (elMins) elMins.textContent = '00';
+          if (elSecs) elSecs.textContent = '00';
+          if (elNote) elNote.textContent = dict.cd_started;
+          return;
+        }
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        if (elDays) elDays.textContent = String(days).padStart(2, '0');
+        if (elHours) elHours.textContent = pad(hours);
+        if (elMins) elMins.textContent = pad(mins);
+        if (elSecs) elSecs.textContent = pad(secs);
+        if (elNote) elNote.textContent = dict.cd_note;
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // -------------------------------------------------------------------
+      // 6. Add to Calendar (.ics Download Generator)
+      // -------------------------------------------------------------------
+      window.downloadICS = function (eventType) {
+        const events = {
+          baraat: {
+            filename: 'Sumair-Weds-Iqra-Baraat.ics',
+            title: 'Baraat — Sumair Khan & Iqra Fatima',
+            startUTC: '20270119T123000Z',
+            endUTC: '20270119T173000Z',
+            location: 'Ashok Farmhouse, FM Tower, Radio Colony, Aligarh',
+            description: 'Departure of Baraat at 6:00 PM from residence (Gul Manzil, Columbia Colony, Nagla Patwari, Aligarh) to proceed for Ashok Farmhouse.'
+          },
+          reception: {
+            filename: 'Sumair-Weds-Iqra-Wedding-Reception.ics',
+            title: 'Wedding Reception — Sumair Khan & Iqra Fatima',
+            startUTC: '20270120T133000Z',
+            endUTC: '20270120T180000Z',
+            location: 'Ashok Farmhouse, Near FM Tower, Radio Colony, Aligarh',
+            description: 'Wedding Reception of Sumair Khan (S/O Ms. Shagufta & Mr. Owais Khan) with Iqra Fatima (D/O Ms. Reshma & Mr. Dilshad Khan). Hosted by Owais Khan & Omair Khan.'
+          }
+        };
+
+        const ev = events[eventType];
+        if (!ev) return;
+
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//SumairWedsIqra//WeddingInvitation//EN',
+          'BEGIN:VEVENT',
+          'DTSTART:' + ev.startUTC,
+          'DTEND:' + ev.endUTC,
+          'SUMMARY:' + ev.title,
+          'LOCATION:' + ev.location,
+          'DESCRIPTION:' + ev.description,
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        try {
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = ev.filename;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          showToast(TRANSLATIONS[currentLang].toast_cal);
+        } catch (_) {
+          showToast(TRANSLATIONS[currentLang].toast_cal_err);
+        }
+      };
+
+      // -------------------------------------------------------------------
+      // 7. Interactive Blessings & Attendance Form + Confetti + WhatsApp
+      // -------------------------------------------------------------------
+      const form = document.getElementById('attendance-form');
+      const successBox = document.getElementById('attendance-success');
+      const successMsg = document.getElementById('attendance-success-msg');
+      const whatsappSendBtn = document.getElementById('whatsapp-send-btn');
+      let lastWhatsappUrl = '';
+
+      function launchGoldConfetti() {
+        const colors = ['#C5A059', '#DFC695', '#8E6F35', '#FAF7F2', '#B69354'];
+        for (let i = 0; i < 34; i++) {
+          const piece = document.createElement('div');
+          piece.className = 'confetti-piece';
+          piece.style.left = Math.random() * 100 + 'vw';
+          piece.style.top = '-14px';
+          piece.style.backgroundColor = colors[i % colors.length];
+          piece.style.borderRadius = i % 2 === 0 ? '2px' : '50%';
+          piece.style.animationDelay = (Math.random() * 0.45).toFixed(2) + 's';
+          document.body.appendChild(piece);
+          setTimeout(function () { piece.remove(); }, 2900);
+        }
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const dict = TRANSLATIONS[currentLang];
+          const name = (document.getElementById('guest-name').value || '').trim();
+          if (!name) {
+            showToast(dict.toast_name_req);
+            return;
+          }
+          const eventSelect = document.getElementById('guest-event');
+          const eventChoice = currentLang === 'ur'
+            ? eventSelect.options[eventSelect.selectedIndex].textContent
+            : eventSelect.value;
+          const guestCount = document.getElementById('guest-count').value;
+          const dua = (document.getElementById('guest-dua').value || '').trim();
+
+          const waLines = currentLang === 'ur'
+            ? [
+                'السلام علیکم! سمیر اور اقرا کی شادی کی تقریب میں شرکت کی تصدیق:',
+                'نام: ' + name,
+                'تقریب: ' + eventChoice,
+                'مہمانوں کی تعداد: ' + guestCount
+              ]
+            : [
+                'Assalamu Alaikum! Confirming attendance for Sumair & Iqra\'s Wedding:',
+                'Name: ' + name,
+                'Attending: ' + eventChoice,
+                'Guests: ' + guestCount
+              ];
+          if (dua) {
+            waLines.push((currentLang === 'ur' ? 'دعائیہ پیغام: ' : 'Blessings / Dua: ') + dua);
+          }
+
+          lastWhatsappUrl = 'https://wa.me/919634607140?text=' + encodeURIComponent(waLines.join('\n'));
+
+          if (successMsg) {
+            successMsg.textContent = currentLang === 'ur'
+              ? 'شکریہ ' + name + '، ہم ' + eventChoice + ' میں آپ (' + guestCount + ' مہمان) کے پُرخلوص استقبال کے منتظر ہیں۔'
+              : 'Thank you, ' + name + '. We warmly look forward to welcoming you (' + guestCount + ' guest' + (guestCount === '1' ? '' : 's') + ') for ' + eventChoice + '.';
+          }
+          if (successBox) {
+            successBox.classList.remove('hidden');
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+          launchGoldConfetti();
+          showToast(dict.toast_confirmed);
+        });
+      }
+
+      if (whatsappSendBtn) {
+        whatsappSendBtn.addEventListener('click', function () {
+          if (lastWhatsappUrl) {
+            window.open(lastWhatsappUrl, '_blank', 'noopener,noreferrer');
+          }
+        });
+      }
+
+      // -------------------------------------------------------------------
+      // 8. Share Invitation Button (Web Share API + execCommand Fallback)
+      // -------------------------------------------------------------------
+      const shareBtn = document.getElementById('share-btn');
+      if (shareBtn) {
+        shareBtn.addEventListener('click', function () {
+          const dict = TRANSLATIONS[currentLang];
+          const shareTitle = dict.page_title;
+          const shareText = currentLang === 'ur'
+            ? 'بسم اللہ الرحمن الرحیم — اویس خان (ولدِ مرحوم منّا خان) آپ کو اپنے فرزند سمیر خان اور اقرا فاطمہ کی شادی کی تقریبات (19 اور 20 جنوری 2027ء، اشوک فارم ہاؤس، علی گڑھ) میں شرکت کی پُرخلوص دعوت دیتے ہیں۔'
+            : 'In the name of Allah, Owais Khan (S/O Late Munna Khan) cordially invites you to the Wedding Celebrations of Sumair Khan & Iqra Fatima on 19 & 20 January 2027 at Ashok Farmhouse, Aligarh.';
+          const shareUrl = window.location.href;
+
+          if (navigator.share && /^https?:/.test(shareUrl)) {
+            navigator.share({ title: shareTitle, text: shareText, url: shareUrl }).catch(function () {});
+            return;
+          }
+
+          try {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = shareText + ' ' + shareUrl;
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(dict.toast_copied);
+          } catch (_) {
+            showToast(dict.toast_copy_fallback);
+          }
+        });
+      }
+
+      // Support direct Urdu link via ?lang=ur
+      try {
+        const params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'ur') {
+          setLanguage('ur');
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+</html>
